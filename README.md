@@ -1,6 +1,6 @@
 # beep-cleaner
 
-Mute every occurrence of a known beep in an audio recording **without changing its length**.
+Mute every occurrence of a known sound in an audio recording **without changing its length**.
 
 Give it a long recording (e.g. an MP3 with a beep before/after each speaking part) and a short clip of the exact beep. It finds each beep and replaces it with silence in place, so every timestamp in the output lines up with the original.
 
