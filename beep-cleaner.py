@@ -5,7 +5,7 @@ The beep is replaced with silence in place, so the output has exactly the
 same number of samples (and therefore the same length/timing) as the input.
 
 Usage:
-    python beepr.py INPUT BEEP [-o OUTPUT] [--threshold 0.6] [--min-gain 0.25] [--pad-ms 10]
+    python beep-cleaner.py INPUT BEEP [-o OUTPUT] [--threshold 0.6] [--min-gain 0.25] [--pad-ms 10]
                     [--fade-ms 2] [--bitrate KBPS] [--dry-run] [--report beeps.csv]
 """
 

@@ -16,7 +16,7 @@ python3 -m venv .venv
 ## Usage
 
 ```bash
-.venv/bin/python beepr.py RECORDING BEEP [options]
+.venv/bin/python beep-cleaner.py RECORDING BEEP [options]
 ```
 
 - `RECORDING` – the audio file containing beeps (mp3, wav, flac, …)
@@ -27,7 +27,7 @@ The result is written next to the input as `<name>_muted.<ext>` (same format; MP
 Example:
 
 ```bash
-.venv/bin/python beepr.py samples/recording.mp3 samples/beep.wav
+.venv/bin/python beep-cleaner.py samples/recording.mp3 samples/beep.wav
 ```
 
 ```
